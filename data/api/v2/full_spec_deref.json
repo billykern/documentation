@@ -489932,7 +489932,7 @@
         }
       },
       "get": {
-        "description": "Get an application key owned by current user",
+        "description": "Get an application key owned by current user.\nThe `key` field will not be returned for organizations in [One-Time Read mode](https://docs.datadoghq.com/account_management/api-app-keys/#one-time-read-mode).",
         "operationId": "GetCurrentUserApplicationKey",
         "parameters": [
           {
@@ -490560,7 +490560,7 @@
         }
       },
       "patch": {
-        "description": "Edit an application key owned by current user",
+        "description": "Edit an application key owned by current user.\nThe `key` field will not be returned for organizations in [One-Time Read mode](https://docs.datadoghq.com/account_management/api-app-keys/#one-time-read-mode).",
         "operationId": "UpdateCurrentUserApplicationKey",
         "parameters": [
           {
